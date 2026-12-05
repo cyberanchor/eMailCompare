@@ -12,6 +12,7 @@ mx:
 - {host: mail.thelemail.com, flag: 🇩🇪, country: Germany, asn: AS24940, org: Hetzner Online GmbH}
 created: '2026-05-31'
 expires: '2027-05-31'
+owner: 🇵🇹 Individual operator
 jurisdiction:
 - Portugal
 description: |-
@@ -28,7 +29,7 @@ price:
 - '2€/month'
 - '12€/year'
 - '3€/month'
-note: 'Auto-collected 2026-10-29 (DNS, RDAP/whois, website); registration not tested. Site mentions: PGP/E2E encryption.'
+note: 'Auto-collected 2026-10-29 (DNS, RDAP/whois, website); registration not tested. Site mentions: PGP/E2E encryption. Operator from the store listings of the Thelemail app (Google Play com.thelemail.mail and the App Store, both linked from thelemail.com; checked 2026-12-05): a private individual in Setúbal, Portugal, not a company; support contact@thel.email and help@thel.email. The website names no company.'
 links:
   tos: https://thelemail.com/de/terms
   privacy: https://thelemail.com/de/privacy

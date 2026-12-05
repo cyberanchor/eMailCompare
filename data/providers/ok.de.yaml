@@ -11,19 +11,20 @@ mx:
 - {host: fallbackmx.spamexperts.eu, flag: 🇩🇪, country: Germany, asn: AS16633, org: 'N-able Technologies, Inc.'}
 - {host: lastmx.spamexperts.net, flag: 🇺🇸, country: United States, asn: AS16633, org: 'N-able Technologies, Inc.'}
 - {host: mx1-eu.spamexperts.com, flag: 🇩🇪, country: Germany, asn: AS16633, org: 'N-able Technologies, Inc.'}
+owner: 🇩🇪 OK.de Services GmbH
 alliance: 14
 jurisdiction:
 - Germany
 description: OK.de
 tos_summary: |-
-  Archived copy (2017): free accounts carry advertising from partners in mail; after 6 months of inactivity stored mail may be deleted without asking and the account restricted, further measures after 1 year; storage above 3 GB only after an abuse check; German law, court of Castrop-Rauxel for merchants
-  https://web.archive.org/web/20170805165830/https://www.ok.de/index.php?action=agb
+  Terms of 2021-06-01 (OK.de and OK.secure): free service financed by advertising, mail sent or received may carry partner ads and partner ad mail is sent; storage above 1 GB only after a check for abuse; no illegal use, spam, attacks or malware, contractual penalty of EUR 5,000 per breach; true personal details required, false ones allow termination and deletion; at least 18 or parental consent; lost password means a new account only; access restricted after 6 months without login, deletion after 12 months; premium billed 3 months ahead, no refunds, storage fees above 10 GB; service "as is", may be stopped at any time; terms may change, continued use is acceptance; exclusive venue the court district of Girona, Spain; operator OK.de Services GmbH, Berlin
+  https://cdn.ok.de/cdn/ff/S2EacS6PvQy0qABqy6bVKDZ0CE6ioG_a-kDpRVZJbFg/1623151687/public/2021-06/Allgemeine%20Nutzungsbedingungen%20ok.de%20%2B%20ok.secure.20210601.pdf
 privacy_summary: |-
   Archived copy (2021): IP address, device identifiers and access data in log files until automatic deletion; data shared only with consent, for contracts, legal duty or legal claims; newsletter by consent; GDPR
   https://web.archive.org/web/20210301172158/https://www.ok.de/company/en/privacy-policy-2/
-note: Auto-collected 2026-10-29 (DNS, RDAP/whois, website); registration not tested.
+note: 'Auto-collected 2026-10-29 (DNS, RDAP/whois, website); registration not tested. Operator from the terms of use for OK.de and OK.secure (version of 2021-06-01, PDF on cdn.ok.de, checked 2026-12-05): OK.de Services GmbH, Uhlandstr. 165/166, 10719 Berlin, Germany, which provides both the OK.de freemail service and the OK.secure messenger. The same company is the developer of the OK.secure app on the App Store (id1518785117) and Google Play (com.oksecure.app), and the oksecure.net site says OK.secure is a service by OK.de Services GmbH at that address. No separate OK.de mail app is listed in the stores now. The ok.de website answers automated requests with HTTP 403, so its current imprint was not read directly. Mail goes through SpamExperts (N-able) MX hosts; website behind Cloudflare.'
 links:
-  tos: https://web.archive.org/web/20170805165830/https://www.ok.de/index.php?action=agb
+  tos: https://cdn.ok.de/cdn/ff/S2EacS6PvQy0qABqy6bVKDZ0CE6ioG_a-kDpRVZJbFg/1623151687/public/2021-06/Allgemeine%20Nutzungsbedingungen%20ok.de%20%2B%20ok.secure.20210601.pdf
   privacy: https://web.archive.org/web/20210301172158/https://www.ok.de/company/en/privacy-policy-2/
 security:
   spf: -all
