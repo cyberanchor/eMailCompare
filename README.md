@@ -252,6 +252,7 @@ Accounts were manually registered on each email service, followed by controlled 
 | 🤖      | foldoy.com             | 🇳🇴   |
 | 🤖      | owlmail.cc             | 🇧🇿   |
 | 🤖      | omucloud.co            | 🇸🇬   |
+| 🤖      | private.ki             | 🇳🇱   |
 
 
 ## Pending email services
