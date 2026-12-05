@@ -12,6 +12,7 @@
 ![GitHub Issues](https://img.shields.io/github/issues/cyberanchor/eMailCompare?color=green&style=flat-square)
 ![GitHub Pull Requests](https://img.shields.io/github/issues-pr/cyberanchor/eMailCompare?color=green&style=flat-square)
 ![GitHub Contributors](https://img.shields.io/github/contributors/cyberanchor/eMailCompare?color=green&style=flat-square)
+[![Last Commit](https://img.shields.io/github/last-commit/cyberanchor/eMailCompare/main?color=green&style=flat-square)](https://github.com/cyberanchor/eMailCompare/commits/main)
 
 [![Hugo](https://img.shields.io/badge/Hugo-FF4088?logo=hugo&logoColor=white&style=flat-square)](https://gohugo.io/)
 [![PaperMod](https://img.shields.io/badge/theme-PaperMod-1F1F1F?style=flat-square)](https://github.com/adityatelange/hugo-PaperMod)
