@@ -250,6 +250,7 @@ Accounts were manually registered on each email service, followed by controlled 
 | 🤖      | viremail.com           | 🇬🇧   |
 | 🤖      | foldoy.com             | 🇳🇴   |
 | 🤖      | owlmail.cc             | 🇧🇿   |
+| 🤖      | omucloud.co            | 🇸🇬   |
 
 
 ## Pending email services
