@@ -350,6 +350,9 @@ Support this project with Monero (XMR):
 <a href="https://github.com/claude" title="Claude (Claude Code: data collection, tools, site)">
   <img src="https://github.com/claude.png?size=64" width="64" height="64" alt="Claude" />
 </a>
+<a href="https://github.com/infopeak" title="infopeak (InfoPeak Mail data)">
+  <img src="https://github.com/infopeak.png?size=64" width="64" height="64" alt="infopeak" />
+</a>
 
 <!--
 ## Star History
