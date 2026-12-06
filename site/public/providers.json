@@ -17391,5 +17391,96 @@
     ],
     "status": "auto",
     "tos_summary": "No spam, bulk messages, phishing, scams, fraud, malware, attacks on the service or automated use; no illegal pornography, non-consensual intimate imagery, illegal goods, incitement to violence, harassment, doxxing or impersonation; no bulk or scripted sign-ups; no offensive, violent or misleading usernames or names suggesting an official role; may suspend or terminate access; lost passphrase means lost data; service free and \"as is\"; terms may change, continued use is acceptance; no governing law named (operator Private.Ki LLC, Wyoming, per Google Play)\nhttps://private.ki/en/terms-conditions"
+  },
+  {
+    "a": [
+      {
+        "asn": "AS51167",
+        "country": "France",
+        "flag": "🇫🇷",
+        "host": "194.163.171.244",
+        "org": "Contabo GmbH"
+      }
+    ],
+    "alliance": 9,
+    "created": "2025-11-08",
+    "description": "InfoPeak Mail — Encrypted Email\nPrivate email with encryption, custom domains and no ads. A European alternative to Gmail, with your data stored in the EU.",
+    "domain": "infopeak.io",
+    "domains": [
+      "infopeak.me"
+    ],
+    "expires": "2027-11-08",
+    "flag": "🇩🇰",
+    "jurisdiction": [
+      "Denmark"
+    ],
+    "last_checked": "2026-12-06",
+    "links": {
+      "imprint": "https://infopeak.io/en/about",
+      "privacy": "https://infopeak.io/en/privacy",
+      "tos": "https://infopeak.io/en/terms"
+    },
+    "mx": [
+      {
+        "asn": "AS51167",
+        "country": "France",
+        "flag": "🇫🇷",
+        "host": "mx.infopeak.me",
+        "org": "Contabo GmbH"
+      }
+    ],
+    "note": "Suggested by the vendor in privacyratings.com issue 18 (https://github.com/privacyratings/privacyratings.com/issues/18, 2026-12-06, submitted by InfoPeak itself). Auto-collected 2026-12-06 (DNS, RDAP/whois, website, mail DNS checks of infopeak.io and infopeak.me); registration not tested. Part of the InfoPeak suite (Mail, Calendar, Contacts, Drive, Photos, Docs, Sheets, Slides, Notes, VPN, Pass, DNS) under one account; addresses are @infopeak.me, the website and accounts are on infopeak.io (infopeak.me/ redirects to https://infopeak.io/en/products/mail). Operator: InfoPeak, CVR 42161543, Mergelsigvej 10, DK-7400 Herning, Denmark (terms, privacy policy, DPA and the Google Play developer listing, which also gives +45 20 90 90 21); the about page says founded in 2024 and no US parent; the CVR register itself (datacvr.virk.dk) answered 403 and was not checked. Servers: the privacy policy names Contabo (Germany) for application, database, mailboxes and mail gateway and Hetzner (Nuremberg) for object storage; IP geolocation (ip-api.com, MaxMind) places the Contabo addresses in Lauterbourg, France; RIPE registers 194.163.160.0/19 to Contabo (DE) and 89.117.48.0/20 (MX) as a block leased through IPXO (LT). Sign-up: an @infopeak.me address, a password that cannot be reset and a backup e-mail address confirmed with a code; two accounts per network. Free: 10 of 12 apps, 5 GB, 2 receive-only aliases; own domain and unlimited aliases with One, Family and Business; secure password-protected messages to outside recipients only with Business. IMAP, SMTP and POP3 on every plan with a device code (imap.infopeak.io, smtp.infopeak.io; autoconfig published on infopeak.me); mail.infopeak.me:993 answers with a certificate for other names. Encryption is applied on the server after spam and virus checks (not end-to-end for incoming mail); the site calls it zero-knowledge. Android app on Google Play (io.infopeak.infopeak_mail), iPhone app announced. MCP access for AI assistants on request of the user. Domains: infopeak.io registered 2025-11-08 (Hostinger, registrant hidden), infopeak.me registered 2026-05-11 (Wayback captures from 2025-02-23 belong to an earlier owner); first Wayback capture of infopeak.io 2026-05-12. No screenshot: the site answers headless Chrome with 403. Mail DNS (infopeak.me): SPF -all, DMARC p=quarantine, TLS-RPT; no MTA-STS, DNSSEC or DANE.",
+    "online_since": "2026-05-12",
+    "order": 261,
+    "owner": "🇩🇰 InfoPeak",
+    "price": [
+      "free",
+      "Plus 200 GB $5.49/month or $35.88/year",
+      "One $12.99/month or $119.88/year",
+      "Family $26.99/month or $263.88/year",
+      "Business Standard $179.88/year per user"
+    ],
+    "privacy_summary": "Incoming mail checked for spam and viruses, then encrypted with the user's personal key before it is stored; files and passwords encrypted on the device; name, address and username kept; IP addresses and request times kept 30 days; sign-up IP and time kept indefinitely to allow two accounts per network (not linked to the account); country from the sign-up IP; first-party cookies only, no ads, no AI training (claimed); content on Contabo servers and Hetzner object storage in Germany, DNS resolver in Finland; Stripe for billing (onward transfer to the US); Android push through Firebase carries sender, subject and own address unless turned off; public GDPR Article 28 DPA\nhttps://infopeak.io/en/privacy",
+    "security": {
+      "dane": "no",
+      "dmarc": "quarantine",
+      "dnssec": "no",
+      "mta_sts": "missing",
+      "spf": "-all",
+      "tls_rpt": "yes"
+    },
+    "servers": [
+      {
+        "host": "imap.infopeak.io:993",
+        "kind": "IMAP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "imap.infopeak.io:143",
+        "kind": "IMAP",
+        "note": "STARTTLS"
+      },
+      {
+        "host": "smtp.infopeak.io:465",
+        "kind": "SMTP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "smtp.infopeak.io:587",
+        "kind": "SMTP",
+        "note": "STARTTLS"
+      },
+      {
+        "host": "pop3.infopeak.io:995",
+        "kind": "POP3",
+        "note": "SSL/TLS"
+      }
+    ],
+    "social": [
+      "https://www.facebook.com/infopeak.io",
+      "https://www.linkedin.com/company/infopeak"
+    ],
+    "status": "auto",
+    "tos_summary": "No illegal use, malware, spam, phishing or fraud, no unauthorized access or disruption of the service; no disposable, single-use or throwaway accounts; no impersonation through display names or aliases; minimum age 16; the sign-up address is added to the product update list (one-click unsubscribe); fair-use request limits on IMAP, SMTP, CalDAV, CardDAV, WebDAV and MCP, not published; data lost with a lost passphrase cannot be recovered; paid plans renew automatically, 30-day trial needs a card; data deleted within 30 days after account deletion; liability capped at 12 months of fees; terms may change with 30 days notice; Danish and EU law, Danish courts (operator InfoPeak, CVR 42161543, Herning)\nhttps://infopeak.io/en/terms"
   }
 ]

@@ -253,6 +253,7 @@ Accounts were manually registered on each email service, followed by controlled 
 | 🤖      | owlmail.cc             | 🇧🇿   |
 | 🤖      | omucloud.co            | 🇸🇬   |
 | 🤖      | private.ki             | 🇺🇸   |
+| 🤖      | infopeak.io            | 🇩🇰   |
 
 
 ## Pending email services
