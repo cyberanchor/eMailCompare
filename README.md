@@ -254,6 +254,7 @@ Accounts were manually registered on each email service, followed by controlled 
 | 🤖      | omucloud.co            | 🇸🇬   |
 | 🤖      | private.ki             | 🇺🇸   |
 | 🤖      | infopeak.io            | 🇩🇰   |
+| 🤖      | reeva.me               | 🇮🇱   |
 
 
 ## Pending email services
