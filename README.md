@@ -255,6 +255,7 @@ Accounts were manually registered on each email service, followed by controlled 
 | 🤖      | private.ki             | 🇺🇸   |
 | 🤖      | infopeak.io            | 🇩🇰   |
 | 🤖      | reeva.me               | 🇮🇱   |
+| 🤖      | privatemail.com        | 🇺🇸   |
 
 
 ## Pending email services
