@@ -1,0 +1,33 @@
+# Copies new commits, branches and tags of this repository to its copy on Codeberg
+# (https://codeberg.org/cyberanchor/<same name>).
+# Safe by design: no --force and no --prune, so nothing on Codeberg is ever deleted or
+# overwritten; if history here is rewritten, the push is refused and this run fails.
+name: copy to Codeberg
+on:
+  push:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: copy-to-codeberg
+  cancel-in-progress: false
+jobs:
+  copy:
+    if: github.repository_owner == 'cyberanchor'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Push branches and tags to Codeberg (fast-forward only, nothing deleted)
+        env:
+          CODEBERG_TOKEN: ${{ secrets.CODEBERG_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.event.repository.name }}
+        run: |
+          set -euo pipefail
+          if [ -z "$CODEBERG_TOKEN" ]; then echo "::error::secret CODEBERG_TOKEN is not set"; exit 1; fi
+          git clone --bare --quiet "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo.git
+          cd repo.git
+          git push "https://cyberanchor:${CODEBERG_TOKEN}@codeberg.org/cyberanchor/${REPO}.git" \
+            'refs/heads/*:refs/heads/*' 'refs/tags/*:refs/tags/*'
