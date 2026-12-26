@@ -1782,3 +1782,23 @@ https://www.linkedin.com/company/xgen-plus","","https://www.xgenplus.com/contact
 POP3 | pops.xgenplus.com:995 | SSL/TLS
 SMTP | smtps.xgenplus.com:465 | SSL/TLS
 SMTP | smtps.xgenplus.com:587 | STARTTLS","2014-11-23","2026-12-26"
+"🇬🇧","alo.ne","evilmail.to
+afra.id
+ra.pe
+e.rip
+sexu.al
+deni.al
+karamb.it
+trapst.ar
+drugabu.se
+exitsc.am
+excus.es","104.21.58.82 | 🇺🇸 | United States | AS13335 | Cloudflare, Inc.
+172.67.157.251 | 🇺🇸 | United States | AS13335 | Cloudflare, Inc.","mx1.alo.ne | 🇬🇧 | United Kingdom | AS16276 | OVH SAS
+mx2.alo.ne | 🇬🇧 | United Kingdom | AS16276 | OVH SAS","","","","Five Eyes (👀 5)","United Kingdom","Alone Services - Enjoy privacy in style
+The luxury privacy based service dedicated to safeguarding your information in style with our personalized bio link service, image hosting and email service.","Lawful use only; no spam, phishing, mail-bombing, abuse of aliases, scanning or attacks, no unsolicited mail to officials or police; no CSAM (reported to NCMEC and the NCA), non-consensual intimate images, gore, doxxing, malware or harassment; accounts and invite codes may not be sold, aliases may be traded; uploads and mailboxes not inspected proactively (claimed), action on reports and abuse signals; content removal, restriction, suspension or ban; material changes announced in the dashboard (updated 2026-04-22)
+https://alo.ne/legal/terms","No IP addresses, access logs, analytics or trackers kept (claimed); mail logs off, switched on for about 2 hours when debugging; user's IP and app name removed from outgoing headers; mail on encrypted disks, optionally encrypted with the user's key; without it stored mail is readable by the service, sender, recipient and subject are visible in transit; encrypted backups every 6 hours kept up to 12 months, so deleted mail can stay in them; argon2id password hash, orders and payment history kept; mail, dashboard and files in the United Kingdom, chat in Canada; Cloudflare in front of the website, Mollie for cards; data given only on valid legal process, user told first where allowed (updated 2026-11-12)
+https://legal.alo.ne/","","","Access £9.99 once (1 address); Premium £4.99/month on top of Access (15 addresses); extra address £0.99 (with Premium)","","Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. Alone Services: email together with a link page (biolink), file hosting, XMPP and IRC chat, a market, a casino with play money and an encrypted budget tracker. The site names no operator or company; it says it began in October 2023 as a side project without investors. United Kingdom = country of the mail, dashboard and file servers per the privacy page (the terms name the UK's NCA for CSAM reports, and prices are in pounds). Sign-up needs an invite code, which is bought in the store (Access) or comes from a Premium member; the form asks for the code, a username and a password, no email or phone field (read from the site's code). Payment by card (Mollie) or cryptocurrency. Access gives one address at alo.ne, Premium 15 addresses on any of the 11 domains. evilmail.to is not in the site's domain list but uses the same MX and SPF, and the DMARC reports of alo.ne go to admin@evilmail.to. Webmail, or mail clients over IMAP. Mail servers mx1 and mx2 at OVH in the United Kingdom, the second on standby; Dovecot. The website is behind Cloudflare, the mail servers are not. Not end-to-end encrypted: with encrypted storage on, new mail is stored encrypted with a key locked by the mail password, but the server handles the password at login. Signed hashes of the website code are published on GitHub (aloneservices/alone-hashes) and compared at check.alo.ne; the code itself is not published. The .ne registry gives no RDAP or whois data. Wayback captures of 2022 show the domain for sale; the first capture of this service is 2024-04-06. Mail DNS: SPF -all, DMARC p=reject; no MTA-STS, TLS-RPT, DNSSEC or DANE.","https://alo.ne/legal/terms","https://legal.alo.ne/","","","","","SPF: -all; DMARC: reject; MTA-STS: missing; TLS-RPT: missing; DNSSEC: no; DANE: no","IMAP | mail.alo.ne:993 | SSL/TLS
+IMAP | mail.alo.ne:143 | STARTTLS
+SMTP | mail.alo.ne:465 | SSL/TLS
+SMTP | mail.alo.ne:587 | STARTTLS
+IMAP software | Dovecot","2024-04-06","2026-12-26"

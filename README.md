@@ -264,6 +264,7 @@ Accounts were manually registered on each email service, followed by controlled 
 | 🤖      | projectsegfau.lt       | 🇮🇳   |
 | 🤖      | tilde.green            | 🇫🇷   |
 | 🤖      | xgenplus.com           | 🇮🇳   |
+| 🤖      | alo.ne                 | 🇬🇧   |
 
 
 ## Pending email services
