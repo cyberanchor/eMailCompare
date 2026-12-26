@@ -255,6 +255,15 @@ Accounts were manually registered on each email service, followed by controlled 
 | 🤖      | infopeak.io            | 🇩🇰   |
 | 🤖      | reeva.me               | 🇮🇱   |
 | 🤖      | privatemail.com        | 🇺🇸   |
+| 🤖      | free.de                | 🇩🇪   |
+| 🤖      | hcoop.net              | 🇺🇸   |
+| 🤖      | ircnow.org             | 🇺🇸   |
+| 🤖      | librem.one             | 🇺🇸   |
+| 🤖      | omaera.org             | 🇨🇱   |
+| 🤖      | postsnap.de            | 🇩🇪   |
+| 🤖      | projectsegfau.lt       | 🇮🇳   |
+| 🤖      | tilde.green            | 🇫🇷   |
+| 🤖      | xgenplus.com           | 🇮🇳   |
 
 
 ## Pending email services

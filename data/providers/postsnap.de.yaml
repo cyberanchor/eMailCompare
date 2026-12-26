@@ -1,0 +1,48 @@
+# eMailCompare provider record; fields are described in data/README.md
+order: 269
+domain: postsnap.de
+status: auto
+flag: 🇩🇪
+domains:
+- flinkpost.de
+a:
+- {host: '46.224.165.211', flag: 🇩🇪, country: Germany, asn: AS24940, org: Hetzner Online GmbH}
+mx:
+- {host: mail.postsnap.de, flag: 🇩🇪, country: Germany, asn: AS24940, org: Hetzner Online GmbH}
+owner: 🇩🇪 Individual operator
+alliance: 14
+jurisdiction:
+- Germany
+description: |-
+  Email mailbox without tracking, hosted in Germany - adminForge Mail
+  Free email mailbox with 1 GB storage, calendar and contacts. No ads, no tracking, stored encrypted and hosted in Germany.
+tos_summary: |-
+  Open to everyone, financed by donations and run by volunteers; no hate or calls for violence, discrimination, Nazi propaganda, bullying, stalking, doxxing, threats, harassment, unmarked explicit or violent material, unmarked or automated advertising; content illegal in Germany is deleted; normally a warning first, then the account is blocked, with the reason given; long-inactive accounts may be deleted; no guarantee of availability, no liability for data loss
+  https://adminforge.de/nutzungsbestimmungen/
+privacy_summary: |-
+  User name and password hash kept; mail logs with IP addresses, sender, recipient, time and size, IP addresses anonymised or deleted after 7 days at most; mail stored on encrypted disks but technically readable by the operator, PGP recommended; automatic spam and virus checks only; no ads, no analysis of the mailbox, no sharing except by legal obligation such as a court order; GDPR
+  https://adminforge.de/datenschutz/#mail
+price:
+- free 1 GB (donations)
+note: 'Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. adminForge Mail, the mailbox service of adminForge, a donation-funded project running free open-source services since 2014. The imprint names a private person in Cologne, who also runs the IT business Giebel.IT. The user picks an address on postsnap.de or flinkpost.de; both domains show the same sign-up page as mail.adminforge.de, and there are no addresses on adminforge.de itself. The sign-up form asks only for the address and a password. Runs on mailcow (Dovecot); IMAP, SMTP, CalDAV, CardDAV and Exchange ActiveSync; 1 GB, no ads; the number of mailboxes is limited (the form showed 1683 still available on 2026-12-26). Servers at Hetzner in Germany. On flinkpost.de the servers are mail.flinkpost.de. Mail DNS (same on both domains): SPF ~all, DMARC p=quarantine, MTA-STS in testing mode, TLS-RPT, DNSSEC and DANE. The Wayback captures of postsnap.de from 2013 and 2014 are older than this service; the first capture of mail.adminforge.de is 2026-05-13.'
+links:
+  tos: https://adminforge.de/nutzungsbestimmungen/
+  privacy: https://adminforge.de/datenschutz/#mail
+  imprint: https://adminforge.de/impressum/
+social:
+- https://kanoa.de/@adminforge
+security:
+  spf: ~all
+  dmarc: quarantine
+  mta_sts: testing
+  tls_rpt: 'yes'
+  dnssec: 'yes'
+  dane: 'yes'
+servers:
+- {kind: IMAP, host: 'mail.postsnap.de:993', note: SSL/TLS}
+- {kind: IMAP, host: 'mail.postsnap.de:143', note: STARTTLS}
+- {kind: SMTP, host: 'mail.postsnap.de:465', note: SSL/TLS}
+- {kind: SMTP, host: 'mail.postsnap.de:587', note: STARTTLS}
+- {kind: IMAP software, host: Dovecot}
+online_since: '2026-05-13'
+last_checked: '2026-12-26'

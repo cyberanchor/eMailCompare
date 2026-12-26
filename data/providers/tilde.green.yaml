@@ -1,0 +1,38 @@
+# eMailCompare provider record; fields are described in data/README.md
+order: 271
+domain: tilde.green
+status: auto
+flag: 🇫🇷
+a:
+- {host: '54.38.176.219', flag: 🇫🇷, country: France, asn: AS16276, org: OVH SAS}
+mx:
+- {host: mail.tilde.green, flag: 🇫🇷, country: France, asn: AS16276, org: OVH SAS}
+created: '2022-03-03'
+expires: '2027-03-03'
+alliance: 9
+jurisdiction:
+- France
+description: |-
+  ~green
+  tilde.green is an open community that thrives of creativity and wildness
+tos_summary: |-
+  Minimum age 13; nothing illegal or harmful; no defacing of other accounts, disrupting the server or others, network or port scanning, phishing or impersonation, pornography, defamation, bigotry or cryptocurrency mining; limits of 50 processes, 40 logins, 1 GB of storage (hard limit 1.5 GB); marked as work in progress
+  https://wiki.tilde.green/tos
+price:
+- free
+note: 'Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. Public-access Unix server (pubnix) of the tilde community; e-mail comes with the shell account and needs no separate sign-up. The sign-up form asks for a user name, an e-mail address, a reason for joining and an SSH public key, and is processed by the operators. Addresses are @tilde.green; own domains on request. IMAP, SMTP and webmail (SnappyMail), or mail clients in the shell. No operator is named and no privacy policy was found, so the jurisdiction is the country of the server (OVH, France). Mail DNS: SPF -all, DMARC p=reject, DNSSEC; no MTA-STS, TLS-RPT or DANE. The IPv6 warning in the screenshot is shown by the site to visitors without IPv6.'
+links:
+  tos: https://wiki.tilde.green/tos
+security:
+  spf: -all
+  dmarc: reject
+  mta_sts: missing
+  tls_rpt: missing
+  dnssec: 'yes'
+  dane: 'no'
+servers:
+- {kind: IMAP, host: 'imap.tilde.green:993', note: SSL/TLS}
+- {kind: SMTP, host: 'smtp.tilde.green:465', note: SSL/TLS}
+- {kind: IMAP software, host: Dovecot}
+online_since: '2022-08-14'
+last_checked: '2026-12-26'

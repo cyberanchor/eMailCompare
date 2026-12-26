@@ -17668,5 +17668,709 @@
     ],
     "status": "auto",
     "tos_summary": "Minimum age 18; Free accounts verified once by a mobile phone number (one number per active Free account, not reusable for 12 months after deletion), paid accounts verified by payment and removed if unpaid within 24 hours; no bulk or automated sign-ups; no spam, CSAM or other illegal content, malware, phishing, unauthorized access, harassment, infringement, impersonation or forged headers, no reselling or access outside the apps and published interfaces; sending limits per plan (20 messages a day for new Free accounts in their first 7 days); lost devices mean lost encrypted data, no recovery; refunds within 7 days for card payments only, not for Bitcoin; inactive Free accounts may be deleted after 12 months; nothing deleted over quota, features become read-only; export controls, no use from sanctioned countries; liability capped at 12 months of fees; Florida law, binding individual AAA arbitration in Orange County, Florida, no class actions, claims within one year (operator PrivateMail LLC, terms updated 2026-11-24)\nhttps://privatemail.com/terms/"
+  },
+  {
+    "a": [
+      {
+        "asn": "AS31371",
+        "country": "Germany",
+        "flag": "🇩🇪",
+        "host": "91.204.6.77",
+        "org": "Wissenschaftsladen Dortmund e.V."
+      }
+    ],
+    "alliance": 14,
+    "description": "Free! – Free!-Projekthomepage\nDas FREE! Projekt wurde Anfang 1991 vom gemeinnützigen Verein Wissenschaftsladen Dortmund e.V. ins Leben gerufen.",
+    "domain": "free.de",
+    "flag": "🇩🇪",
+    "jurisdiction": [
+      "Germany"
+    ],
+    "last_checked": "2026-12-26",
+    "links": {
+      "imprint": "https://www.free.de/impressum/",
+      "privacy": "https://www.free.de/policy/",
+      "tos": "https://www.free.de/policy/"
+    },
+    "mx": [
+      {
+        "asn": "AS31371",
+        "country": "Germany",
+        "flag": "🇩🇪",
+        "host": "pop.free.de",
+        "org": "Wissenschaftsladen Dortmund e.V."
+      }
+    ],
+    "note": "Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. Non-commercial project started in 1991 by the association Wissenschaftsladen Dortmund e.V. (register VR 3129, Dortmund), which also runs its own network (AS31371) and servers. Mailboxes are given on request only: applicants have to explain their interest or identity, for example by a recommendation from a known person or group (FAQ of 2018), and not every request is answered. 200 MB or more, addresses @free.de with aliases, own domains possible; the same address works for XMPP, Nextcloud and the file depot. IMAP, POP3, SMTP and Roundcube webmail. Users are expected to donate towards the costs. Mail DNS: SPF ~all, DMARC p=reject; no MTA-STS, TLS-RPT, DNSSEC or DANE.",
+    "online_since": "1996-11-04",
+    "order": 264,
+    "owner": "🇩🇪 Wissenschaftsladen Dortmund e.V.",
+    "price": [
+      "by donation (usually 3 to 15 EUR/month for a mailbox)"
+    ],
+    "privacy_summary": "No extra data collected, log files only as long as technically needed (connection data deleted after a week at most, according to the about page); nothing given to third parties or sold; data handed to police or prosecutors when the law forces it, users told if allowed\nhttps://www.free.de/policy/",
+    "security": {
+      "dane": "no",
+      "dmarc": "reject",
+      "dnssec": "no",
+      "mta_sts": "missing",
+      "spf": "~all",
+      "tls_rpt": "missing"
+    },
+    "servers": [
+      {
+        "host": "pop.free.de:993",
+        "kind": "IMAP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "pop.free.de:995",
+        "kind": "POP3",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "smtp.free.de:465",
+        "kind": "SMTP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "smtp.free.de:587",
+        "kind": "SMTP",
+        "note": "STARTTLS"
+      },
+      {
+        "host": "Dovecot",
+        "kind": "IMAP software"
+      }
+    ],
+    "status": "auto",
+    "tos_summary": "Non-commercial use; no calls for crimes, insulting, racist or pornographic content, false claims, guides to illegal acts, pirated material, spam or attacks on other computers; accounts may be disabled without notice, services refused without reasons, policy changed at any time; no guarantee of availability\nhttps://www.free.de/policy/"
+  },
+  {
+    "a": [
+      {
+        "asn": "AS14061",
+        "country": "United States",
+        "flag": "🇺🇸",
+        "host": "68.183.54.165",
+        "org": "DigitalOcean, LLC"
+      }
+    ],
+    "alliance": 5,
+    "created": "2003-07-26",
+    "description": "HCoop – The Internet Hosting Cooperative\nWe are an Internet hosting service and community, run democratically as a USA 501(c)(12) non-profit corporation.",
+    "domain": "hcoop.net",
+    "expires": "2027-05-14",
+    "flag": "🇺🇸",
+    "jurisdiction": [
+      "United States"
+    ],
+    "last_checked": "2026-12-26",
+    "links": {
+      "imprint": "https://hcoop.net/who",
+      "privacy": "https://wiki.hcoop.net/MemberManual/DataRetentionPolicy",
+      "tos": "https://hcoop.net/tos.html"
+    },
+    "mx": [
+      {
+        "asn": "AS14061",
+        "country": "United States",
+        "flag": "🇺🇸",
+        "host": "mail.hcoop.net",
+        "org": "DigitalOcean, LLC"
+      },
+      {
+        "asn": "AS14061",
+        "country": "United States",
+        "flag": "🇺🇸",
+        "host": "minsky.hcoop.net",
+        "org": "DigitalOcean, LLC"
+      }
+    ],
+    "note": "Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. Non-profit hosting cooperative registered in Pennsylvania; every member has a vote. Mailboxes come with the membership, together with shell account, web hosting and databases (40 GB and more of storage). Applications are approved by the board, usually within two days; the form asks for the full legal name, a contact e-mail and payment details (PayPal or Stripe); a separate form for persons under 18. By default mail to the HCoop address is forwarded; the member chooses HCoop as mail provider in the application or later. Addresses are @hcoop.net or on own domains. IMAP and POP3 (Courier), SMTP (Exim), webmail (Roundcube). Servers at DigitalOcean in the United States. Mail DNS: SPF -all; no DMARC, MTA-STS, TLS-RPT, DNSSEC or DANE.",
+    "online_since": "2003-10-09",
+    "order": 265,
+    "owner": "🇺🇸 HCOOP, Inc.",
+    "price": [
+      "$7/month (membership)"
+    ],
+    "privacy_summary": "Data kept private and not shared with private parties (claimed); mail is stored in the home directory, which is backed up every night with backups kept up to 6 months, also after leaving unless deletion is asked for (data retention policy of 2013); a fuller privacy policy exists only as a draft\nhttps://wiki.hcoop.net/MemberManual/DataRetentionPolicy",
+    "security": {
+      "dane": "no",
+      "dmarc": "missing",
+      "dnssec": "no",
+      "mta_sts": "missing",
+      "spf": "-all",
+      "tls_rpt": "missing"
+    },
+    "servers": [
+      {
+        "host": "mail.hcoop.net:993",
+        "kind": "IMAP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "mail.hcoop.net:143",
+        "kind": "IMAP",
+        "note": "STARTTLS"
+      },
+      {
+        "host": "mail.hcoop.net:995",
+        "kind": "POP3",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "mail.hcoop.net:465",
+        "kind": "SMTP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "Courier",
+        "kind": "IMAP software"
+      }
+    ],
+    "status": "auto",
+    "tos_summary": "Members are responsible for all content and activity of their account and for breaches of the contracts with Linode and DigitalOcean, including legal costs; no copyright infringement, child pornography, forged headers, denial of service, mail-bombing, sniffing or scanning; no passing the service on to third parties without approval; service may be refused at any time for any reason; changes announced by e-mail at least one week before\nhttps://hcoop.net/tos.html"
+  },
+  {
+    "a": [
+      {
+        "asn": "AS53667",
+        "country": "United States",
+        "flag": "🇺🇸",
+        "host": "198.251.82.194",
+        "org": "FranTech Solutions"
+      }
+    ],
+    "alliance": 5,
+    "created": "2019-09-09",
+    "description": "IRCNow: The Users' Network\nIRCNow provides internet services for the free and open source community.",
+    "domain": "ircnow.org",
+    "expires": "2027-09-09",
+    "flag": "🇺🇸",
+    "jurisdiction": [
+      "United States"
+    ],
+    "last_checked": "2026-12-26",
+    "links": {
+      "privacy": "https://ircnow.org/index.php?n=Terms.Privacy",
+      "tos": "https://ircnow.org/index.php?n=Terms.Terms"
+    },
+    "mx": [
+      {
+        "asn": "AS53667",
+        "country": "United States",
+        "flag": "🇺🇸",
+        "host": "mail.ircnow.org",
+        "org": "FranTech Solutions"
+      }
+    ],
+    "note": "Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. E-mail of IRCNow, a federation of IRC networks run by their own teams of sysadmins (\"The Pony Express\", since June 2019). Accounts are by invitation: connect to one of the IRC servers and ask an admin. 1 GB, IMAP, POP3, SMTP and webmail, addresses @ircnow.org. The privacy policy says openly that staff can read e-mails and files and that they may be kept for good. Runs on OpenBSD software (OpenSMTPD) with Dovecot, at FranTech Solutions in the United States. No company is named, so the jurisdiction is the country of the server; the terms also refer to US law. Wayback captures from 2001 belong to an earlier owner of the name; the domain was registered again on 2019-09-09. Mail DNS: SPF -all, DMARC p=none, TLS-RPT; MTA-STS is announced in DNS, but its policy file does not work; no DNSSEC or DANE.",
+    "online_since": "2019-11-16",
+    "order": 266,
+    "price": [
+      "free 1 GB (invite only)"
+    ],
+    "privacy_summary": "IP address, User-Agent and other account metadata logged and stored permanently; staff have access to e-mails and files, which may be archived permanently; no real name or phone number for most services, Tor often possible; nothing sold to third parties, abuse reports possible; deletion by mail to support@ircnow.org (updated 2023-03-21)\nhttps://ircnow.org/index.php?n=Terms.Privacy",
+    "security": {
+      "dane": "no",
+      "dmarc": "none",
+      "dnssec": "no",
+      "mta_sts": "broken",
+      "spf": "-all",
+      "tls_rpt": "yes"
+    },
+    "servers": [
+      {
+        "host": "imap.ircnow.org:993",
+        "kind": "IMAP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "mail.ircnow.org:465",
+        "kind": "SMTP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "mail.ircnow.org:587",
+        "kind": "SMTP",
+        "note": "STARTTLS"
+      },
+      {
+        "host": "Dovecot",
+        "kind": "IMAP software"
+      }
+    ],
+    "status": "auto",
+    "tos_summary": "One account per person, no shared accounts; no porn, illegal drugs, gambling, slander, copyright infringement, violent threats, spam, cracking or DDoS; as is without warranty, no liability for data loss or downtime\nhttps://ircnow.org/index.php?n=Terms.Terms"
+  },
+  {
+    "a": [
+      {
+        "asn": "AS14061",
+        "country": "United States",
+        "flag": "🇺🇸",
+        "host": "192.241.214.14",
+        "org": "DigitalOcean, LLC"
+      }
+    ],
+    "alliance": 5,
+    "created": "2019-01-05",
+    "description": "Librem One is a growing bundle of ethical services\nLibrem Mail offers you an end-to-end encrypted email account, ensuring that all communication is kept private by using best-in-class cryptography.",
+    "domain": "librem.one",
+    "expires": "2028-01-05",
+    "flag": "🇺🇸",
+    "jurisdiction": [
+      "United States"
+    ],
+    "last_checked": "2026-12-26",
+    "links": {
+      "code": "https://source.puri.sm/liberty/services",
+      "imprint": "https://puri.sm/about/",
+      "privacy": "https://librem.one/policy/",
+      "tos": "https://librem.one/policy/"
+    },
+    "mx": [
+      {
+        "asn": "AS212317",
+        "country": "United States",
+        "flag": "🇺🇸",
+        "host": "mx.librem.one",
+        "org": "Hetzner Online GmbH"
+      }
+    ],
+    "note": "Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. Librem Mail is part of Librem One, the service bundle of the hardware maker Purism, SPC (Social Purpose Corporation, founded 2014, maker of Librem laptops and phones). Mail is only in the paid Complete bundle and the Family pack; the free Basic bundle has chat and social only. Addresses are @librem.one. Works with ordinary IMAP, POP3 and SMTP clients. The policy says that mail which is not end-to-end encrypted is \"temporary\" and deleted after 30 days: check this before using it as an archive. During the check smtp.librem.one answered port 587 of our server with a temporary error (451), so sending was not confirmed. Mail DNS: SPF -all, DMARC p=reject; no MTA-STS, TLS-RPT, DNSSEC or DANE.",
+    "online_since": "2019-04-30",
+    "order": 267,
+    "owner": "🇺🇸 Purism, SPC",
+    "price": [
+      "Complete bundle (mail, chat, social, VPN) $7.99/month or $71.91/year",
+      "Family pack, five complete bundles, $14.99/month or $134.91/year"
+    ],
+    "privacy_summary": "No ads, no tracking, no profiling, no selling or sharing of data (claimed); messages that are neither public nor end-to-end encrypted count as temporary and are deleted after 30 days; contact only for security problems, changes or a lawful request for account information (policy of 2019-04-11)\nhttps://librem.one/policy/",
+    "security": {
+      "dane": "no",
+      "dmarc": "reject",
+      "dnssec": "no",
+      "mta_sts": "missing",
+      "spf": "-all",
+      "tls_rpt": "missing"
+    },
+    "servers": [
+      {
+        "host": "imap.librem.one:993",
+        "kind": "IMAP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "imap.librem.one:143",
+        "kind": "IMAP",
+        "note": "STARTTLS"
+      },
+      {
+        "host": "smtp.librem.one:587",
+        "kind": "SMTP",
+        "note": "STARTTLS"
+      },
+      {
+        "host": "pop.librem.one:995",
+        "kind": "POP3",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "Dovecot",
+        "kind": "IMAP software"
+      }
+    ],
+    "status": "auto",
+    "tos_summary": "User solely responsible for the content and activity of the account; Purism cooperates with lawful requests; users keep their copyright, public messages under CC BY-SA 4.0, DMCA requests to takedown@puri.sm; account names are never reused, a cancelled account deletes all data; a lost password without a recovery address cannot be restored (policy of 2019-04-11, terms and privacy on one page)\nhttps://librem.one/policy/"
+  },
+  {
+    "a": [
+      {
+        "asn": "AS7489",
+        "country": "Netherlands",
+        "flag": "🇳🇱",
+        "host": "185.185.40.202",
+        "org": "HostUS"
+      }
+    ],
+    "created": "2013-08-31",
+    "description": "オマエラ\nThis is my personal server for some self-hosted services; feel free to use any of them.",
+    "domain": "omaera.org",
+    "expires": "2027-08-31",
+    "flag": "🇨🇱",
+    "jurisdiction": [
+      "Chile"
+    ],
+    "last_checked": "2026-12-26",
+    "links": {
+      "privacy": "https://omaera.org/server",
+      "tos": "https://omaera.org/server"
+    },
+    "mx": [
+      {
+        "asn": "AS7489",
+        "country": "Netherlands",
+        "flag": "🇳🇱",
+        "host": "mail.omaera.org",
+        "org": "HostUS"
+      }
+    ],
+    "note": "Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. Personal server of one person, who writes that they live in Chile; other people may use its services. A mailbox is given on request by e-mail with the wanted user name. IMAP, SMTP and Roundcube webmail, spam filter rspamd; addresses @omaera.org. The mail server is in the Netherlands (HostUS) and was moved to OpenBSD with OpenSMTPD in April 2026. The jurisdiction is the country of the operator. Mail DNS: SPF -all, DMARC p=none; no MTA-STS, TLS-RPT, DNSSEC or DANE.",
+    "online_since": "2014-12-18",
+    "order": 268,
+    "owner": "🇨🇱 Individual operator",
+    "price": [
+      "free (on request)"
+    ],
+    "privacy_summary": "IP addresses removed from outgoing mail and from the logs, logs deleted after 5 days; no tracking, no personal information asked for or stored; client connections always encrypted, server-to-server not enforced\nhttps://omaera.org/server",
+    "security": {
+      "dane": "no",
+      "dmarc": "none",
+      "dnssec": "no",
+      "mta_sts": "missing",
+      "spf": "-all",
+      "tls_rpt": "missing"
+    },
+    "servers": [
+      {
+        "host": "mail.omaera.org:993",
+        "kind": "IMAP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "mail.omaera.org:465",
+        "kind": "SMTP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "Dovecot",
+        "kind": "IMAP software"
+      }
+    ],
+    "status": "auto",
+    "tos_summary": "Free to use; no illegal activities, malware or spam, accounts removed after justified reports\nhttps://omaera.org/server"
+  },
+  {
+    "a": [
+      {
+        "asn": "AS24940",
+        "country": "Germany",
+        "flag": "🇩🇪",
+        "host": "46.224.165.211",
+        "org": "Hetzner Online GmbH"
+      }
+    ],
+    "alliance": 14,
+    "description": "Email mailbox without tracking, hosted in Germany - adminForge Mail\nFree email mailbox with 1 GB storage, calendar and contacts. No ads, no tracking, stored encrypted and hosted in Germany.",
+    "domain": "postsnap.de",
+    "domains": [
+      "flinkpost.de"
+    ],
+    "flag": "🇩🇪",
+    "jurisdiction": [
+      "Germany"
+    ],
+    "last_checked": "2026-12-26",
+    "links": {
+      "imprint": "https://adminforge.de/impressum/",
+      "privacy": "https://adminforge.de/datenschutz/#mail",
+      "tos": "https://adminforge.de/nutzungsbestimmungen/"
+    },
+    "mx": [
+      {
+        "asn": "AS24940",
+        "country": "Germany",
+        "flag": "🇩🇪",
+        "host": "mail.postsnap.de",
+        "org": "Hetzner Online GmbH"
+      }
+    ],
+    "note": "Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. adminForge Mail, the mailbox service of adminForge, a donation-funded project running free open-source services since 2014. The imprint names a private person in Cologne, who also runs the IT business Giebel.IT. The user picks an address on postsnap.de or flinkpost.de; both domains show the same sign-up page as mail.adminforge.de, and there are no addresses on adminforge.de itself. The sign-up form asks only for the address and a password. Runs on mailcow (Dovecot); IMAP, SMTP, CalDAV, CardDAV and Exchange ActiveSync; 1 GB, no ads; the number of mailboxes is limited (the form showed 1683 still available on 2026-12-26). Servers at Hetzner in Germany. On flinkpost.de the servers are mail.flinkpost.de. Mail DNS (same on both domains): SPF ~all, DMARC p=quarantine, MTA-STS in testing mode, TLS-RPT, DNSSEC and DANE. The Wayback captures of postsnap.de from 2013 and 2014 are older than this service; the first capture of mail.adminforge.de is 2026-05-13.",
+    "online_since": "2026-05-13",
+    "order": 269,
+    "owner": "🇩🇪 Individual operator",
+    "price": [
+      "free 1 GB (donations)"
+    ],
+    "privacy_summary": "User name and password hash kept; mail logs with IP addresses, sender, recipient, time and size, IP addresses anonymised or deleted after 7 days at most; mail stored on encrypted disks but technically readable by the operator, PGP recommended; automatic spam and virus checks only; no ads, no analysis of the mailbox, no sharing except by legal obligation such as a court order; GDPR\nhttps://adminforge.de/datenschutz/#mail",
+    "security": {
+      "dane": "yes",
+      "dmarc": "quarantine",
+      "dnssec": "yes",
+      "mta_sts": "testing",
+      "spf": "~all",
+      "tls_rpt": "yes"
+    },
+    "servers": [
+      {
+        "host": "mail.postsnap.de:993",
+        "kind": "IMAP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "mail.postsnap.de:143",
+        "kind": "IMAP",
+        "note": "STARTTLS"
+      },
+      {
+        "host": "mail.postsnap.de:465",
+        "kind": "SMTP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "mail.postsnap.de:587",
+        "kind": "SMTP",
+        "note": "STARTTLS"
+      },
+      {
+        "host": "Dovecot",
+        "kind": "IMAP software"
+      }
+    ],
+    "social": [
+      "https://kanoa.de/@adminforge"
+    ],
+    "status": "auto",
+    "tos_summary": "Open to everyone, financed by donations and run by volunteers; no hate or calls for violence, discrimination, Nazi propaganda, bullying, stalking, doxxing, threats, harassment, unmarked explicit or violent material, unmarked or automated advertising; content illegal in Germany is deleted; normally a warning first, then the account is blocked, with the reason given; long-inactive accounts may be deleted; no guarantee of availability, no liability for data loss\nhttps://adminforge.de/nutzungsbestimmungen/"
+  },
+  {
+    "a": [
+      {
+        "asn": "AS58212",
+        "country": "Germany",
+        "flag": "🇩🇪",
+        "host": "45.145.41.226",
+        "org": "dataforest GmbH"
+      }
+    ],
+    "created": "2022-04-09",
+    "description": "Project Segfault\nOpen-source development and hosted services.",
+    "domain": "projectsegfau.lt",
+    "expires": "2027-04-10",
+    "flag": "🇮🇳",
+    "jurisdiction": [
+      "India"
+    ],
+    "last_checked": "2026-12-26",
+    "links": {
+      "code": "https://github.com/ProjectSegfault/",
+      "imprint": "https://projectsegfau.lt/team",
+      "privacy": "https://projectsegfau.lt/legal/privacy-policy",
+      "tos": "https://projectsegfau.lt/legal/tos"
+    },
+    "mx": [
+      {
+        "asn": "AS24560",
+        "country": "India",
+        "flag": "🇮🇳",
+        "host": "mail.projectsegfau.lt",
+        "org": "Bharti Airtel Ltd., Telemedia Services"
+      }
+    ],
+    "note": "Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. Volunteer project hosting open-source services. The mail service (Mailu, with Roundcube webmail) carries the project's own mail and is open by invitation to people who contact the team; 2 GB per user, more on request. The mail server stands on a residential line in India (Bharti Airtel), so outgoing mail goes through a relay provided by Selea; the website is in Germany. No company is named, so the jurisdiction is the country of the mail server. The .lt domain is a play on the word \"segfault\", not a sign of Lithuania. Takes donations by Liberapay, UPI and cryptocurrency (Monero, Bitcoin, Litecoin). Mail DNS: SPF ~all, DMARC p=reject, DNSSEC; no MTA-STS, TLS-RPT or DANE.",
+    "online_since": "2022-04-25",
+    "order": 270,
+    "price": [
+      "free (invite only, donations)"
+    ],
+    "privacy_summary": "Request logging off by default (IP address and User-Agent not logged), traffic counted, full logs only for a short time during attacks and deleted afterwards; nothing sold or given to outsiders, but data handed to law enforcement with a verified warrant; deletion and GDPR requests by e-mail or Matrix (updated 2024-01-25; written for all services, not for mail in particular)\nhttps://projectsegfau.lt/legal/privacy-policy",
+    "security": {
+      "dane": "no",
+      "dmarc": "reject",
+      "dnssec": "yes",
+      "mta_sts": "missing",
+      "spf": "~all",
+      "tls_rpt": "missing"
+    },
+    "servers": [
+      {
+        "host": "mail.projectsegfau.lt:993",
+        "kind": "IMAP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "mail.projectsegfau.lt:143",
+        "kind": "IMAP",
+        "note": "STARTTLS"
+      },
+      {
+        "host": "mail.projectsegfau.lt:465",
+        "kind": "SMTP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "mail.projectsegfau.lt:587",
+        "kind": "SMTP",
+        "note": "STARTTLS"
+      },
+      {
+        "host": "mail.projectsegfau.lt:995",
+        "kind": "POP3",
+        "note": "SSL/TLS"
+      }
+    ],
+    "status": "auto",
+    "tos_summary": "No denial of service or disruption, doxxing or harassment, nothing illegal in the USA, the Netherlands or India; services as is, no liability for data loss, users keep their own backups; access ended without warning, serious cases reported to the police\nhttps://projectsegfau.lt/legal/tos"
+  },
+  {
+    "a": [
+      {
+        "asn": "AS16276",
+        "country": "France",
+        "flag": "🇫🇷",
+        "host": "54.38.176.219",
+        "org": "OVH SAS"
+      }
+    ],
+    "alliance": 9,
+    "created": "2022-03-03",
+    "description": "~green\ntilde.green is an open community that thrives of creativity and wildness",
+    "domain": "tilde.green",
+    "expires": "2027-03-03",
+    "flag": "🇫🇷",
+    "jurisdiction": [
+      "France"
+    ],
+    "last_checked": "2026-12-26",
+    "links": {
+      "tos": "https://wiki.tilde.green/tos"
+    },
+    "mx": [
+      {
+        "asn": "AS16276",
+        "country": "France",
+        "flag": "🇫🇷",
+        "host": "mail.tilde.green",
+        "org": "OVH SAS"
+      }
+    ],
+    "note": "Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. Public-access Unix server (pubnix) of the tilde community; e-mail comes with the shell account and needs no separate sign-up. The sign-up form asks for a user name, an e-mail address, a reason for joining and an SSH public key, and is processed by the operators. Addresses are @tilde.green; own domains on request. IMAP, SMTP and webmail (SnappyMail), or mail clients in the shell. No operator is named and no privacy policy was found, so the jurisdiction is the country of the server (OVH, France). Mail DNS: SPF -all, DMARC p=reject, DNSSEC; no MTA-STS, TLS-RPT or DANE. The IPv6 warning in the screenshot is shown by the site to visitors without IPv6.",
+    "online_since": "2022-08-14",
+    "order": 271,
+    "price": [
+      "free"
+    ],
+    "security": {
+      "dane": "no",
+      "dmarc": "reject",
+      "dnssec": "yes",
+      "mta_sts": "missing",
+      "spf": "-all",
+      "tls_rpt": "missing"
+    },
+    "servers": [
+      {
+        "host": "imap.tilde.green:993",
+        "kind": "IMAP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "smtp.tilde.green:465",
+        "kind": "SMTP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "Dovecot",
+        "kind": "IMAP software"
+      }
+    ],
+    "status": "auto",
+    "tos_summary": "Minimum age 13; nothing illegal or harmful; no defacing of other accounts, disrupting the server or others, network or port scanning, phishing or impersonation, pornography, defamation, bigotry or cryptocurrency mining; limits of 50 processes, 40 logins, 1 GB of storage (hard limit 1.5 GB); marked as work in progress\nhttps://wiki.tilde.green/tos"
+  },
+  {
+    "a": [
+      {
+        "asn": "AS17753",
+        "country": "India",
+        "flag": "🇮🇳",
+        "host": "202.157.87.22",
+        "org": "DATA INGENIOUS GLOBAL LIMITED"
+      }
+    ],
+    "created": "2014-10-11",
+    "description": "Indian Email Service for Business | XgenPlus, Made in India\nBusiness email from an Indian company, hosted in India: your own domain, addresses in Hindi and 55+ languages, GST invoice, from ₹21 per user a month. Trusted by PSUs, banks and government departments.",
+    "domain": "xgenplus.com",
+    "expires": "2027-10-11",
+    "flag": "🇮🇳",
+    "jurisdiction": [
+      "India"
+    ],
+    "last_checked": "2026-12-26",
+    "links": {
+      "imprint": "https://www.xgenplus.com/contact.html",
+      "privacy": "https://www.xgenplus.com/privacy-policy",
+      "tos": "https://www.xgenplus.com/terms-conditions"
+    },
+    "mx": [
+      {
+        "asn": "AS17753",
+        "country": "India",
+        "flag": "🇮🇳",
+        "host": "mx1.xgenplus.com",
+        "org": "DATA INGENIOUS GLOBAL LIMITED"
+      },
+      {
+        "asn": "AS17753",
+        "country": "India",
+        "flag": "🇮🇳",
+        "host": "mx2.xgenplus.com",
+        "org": "DATA INGENIOUS GLOBAL LIMITED"
+      }
+    ],
+    "note": "Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. Business e-mail on the customer's own domain, by Data Xgen Technologies Pvt Ltd (Jaipur, Rajasthan; \"a Data Group enterprise\"); there are no personal addresses on xgenplus.com. Known for internationalised addresses (EAI) in Hindi and other scripts. Plans are per user and can be mixed on one domain; prices without the 18% GST for customers in India; also sold as an on-premises server. Webmail, IMAP, POP3 and SMTP, mobile apps; AI writing help from Starter Pro, S/MIME and data loss prevention from Advance Pro. Servers in India, in the network of Data Ingenious Global Limited (AS17753). Large parts of the privacy policy read like an old Google policy (it mentions YouTube and DoubleClick), so it says little about this service in particular. Mail DNS: SPF ~all, DMARC p=quarantine; no MTA-STS, TLS-RPT, DNSSEC or DANE.",
+    "online_since": "2014-11-23",
+    "order": 272,
+    "owner": "🇮🇳 Data Xgen Technologies Pvt Ltd",
+    "price": [
+      "trial 30 days ₹2/user",
+      "Starter 2 GB ₹21 per user/month billed yearly",
+      "Starter Pro 5 GB ₹31",
+      "Premium 10 GB ₹50",
+      "Advance 30 GB ₹85",
+      "Advance Pro 50 GB ₹111",
+      "Enterprise 100 GB ₹167",
+      "Enterprise Pro unlimited ₹399"
+    ],
+    "privacy_summary": "Name, e-mail, phone number, payment card, device data, IP address, search queries, location and contacts chosen by the user may be collected; the text speaks of advertising and profiles; on the website Google, Meta, LinkedIn and X tags only after consent; Gmail import read-only, not used for ads or AI training; data given out when law or a government request demands it\nhttps://www.xgenplus.com/privacy-policy",
+    "security": {
+      "dane": "no",
+      "dmarc": "quarantine",
+      "dnssec": "no",
+      "mta_sts": "missing",
+      "spf": "~all",
+      "tls_rpt": "missing"
+    },
+    "servers": [
+      {
+        "host": "imaps.xgenplus.com:993",
+        "kind": "IMAP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "pops.xgenplus.com:995",
+        "kind": "POP3",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "smtps.xgenplus.com:465",
+        "kind": "SMTP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "smtps.xgenplus.com:587",
+        "kind": "SMTP",
+        "note": "STARTTLS"
+      }
+    ],
+    "social": [
+      "https://www.facebook.com/Xgenplusemail",
+      "https://www.instagram.com/xgenplus",
+      "https://x.com/xgenplus",
+      "https://www.linkedin.com/company/xgen-plus"
+    ],
+    "status": "auto",
+    "tos_summary": "Lawful use only, true registration data; fees not refundable unless stated otherwise; liability limited to the amount paid or 100 rupees, whichever is less; terms may change at any time; Indian law, courts of Jaipur\nhttps://www.xgenplus.com/terms-conditions"
   }
 ]

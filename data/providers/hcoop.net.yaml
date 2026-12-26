@@ -1,0 +1,47 @@
+# eMailCompare provider record; fields are described in data/README.md
+order: 265
+domain: hcoop.net
+status: auto
+flag: 🇺🇸
+a:
+- {host: '68.183.54.165', flag: 🇺🇸, country: United States, asn: AS14061, org: 'DigitalOcean, LLC'}
+mx:
+- {host: mail.hcoop.net, flag: 🇺🇸, country: United States, asn: AS14061, org: 'DigitalOcean, LLC'}
+- {host: minsky.hcoop.net, flag: 🇺🇸, country: United States, asn: AS14061, org: 'DigitalOcean, LLC'}
+created: '2003-07-26'
+expires: '2027-05-14'
+owner: 🇺🇸 HCOOP, Inc.
+alliance: 5
+jurisdiction:
+- United States
+description: |-
+  HCoop – The Internet Hosting Cooperative
+  We are an Internet hosting service and community, run democratically as a USA 501(c)(12) non-profit corporation.
+tos_summary: |-
+  Members are responsible for all content and activity of their account and for breaches of the contracts with Linode and DigitalOcean, including legal costs; no copyright infringement, child pornography, forged headers, denial of service, mail-bombing, sniffing or scanning; no passing the service on to third parties without approval; service may be refused at any time for any reason; changes announced by e-mail at least one week before
+  https://hcoop.net/tos.html
+privacy_summary: |-
+  Data kept private and not shared with private parties (claimed); mail is stored in the home directory, which is backed up every night with backups kept up to 6 months, also after leaving unless deletion is asked for (data retention policy of 2013); a fuller privacy policy exists only as a draft
+  https://wiki.hcoop.net/MemberManual/DataRetentionPolicy
+price:
+- $7/month (membership)
+note: 'Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. Non-profit hosting cooperative registered in Pennsylvania; every member has a vote. Mailboxes come with the membership, together with shell account, web hosting and databases (40 GB and more of storage). Applications are approved by the board, usually within two days; the form asks for the full legal name, a contact e-mail and payment details (PayPal or Stripe); a separate form for persons under 18. By default mail to the HCoop address is forwarded; the member chooses HCoop as mail provider in the application or later. Addresses are @hcoop.net or on own domains. IMAP and POP3 (Courier), SMTP (Exim), webmail (Roundcube). Servers at DigitalOcean in the United States. Mail DNS: SPF -all; no DMARC, MTA-STS, TLS-RPT, DNSSEC or DANE.'
+links:
+  tos: https://hcoop.net/tos.html
+  privacy: https://wiki.hcoop.net/MemberManual/DataRetentionPolicy
+  imprint: https://hcoop.net/who
+security:
+  spf: -all
+  dmarc: missing
+  mta_sts: missing
+  tls_rpt: missing
+  dnssec: 'no'
+  dane: 'no'
+servers:
+- {kind: IMAP, host: 'mail.hcoop.net:993', note: SSL/TLS}
+- {kind: IMAP, host: 'mail.hcoop.net:143', note: STARTTLS}
+- {kind: POP3, host: 'mail.hcoop.net:995', note: SSL/TLS}
+- {kind: SMTP, host: 'mail.hcoop.net:465', note: SSL/TLS}
+- {kind: IMAP software, host: Courier}
+online_since: '2003-10-09'
+last_checked: '2026-12-26'

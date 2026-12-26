@@ -1,0 +1,43 @@
+# eMailCompare provider record; fields are described in data/README.md
+order: 266
+domain: ircnow.org
+status: auto
+flag: 🇺🇸
+a:
+- {host: '198.251.82.194', flag: 🇺🇸, country: United States, asn: AS53667, org: FranTech Solutions}
+mx:
+- {host: mail.ircnow.org, flag: 🇺🇸, country: United States, asn: AS53667, org: FranTech Solutions}
+created: '2019-09-09'
+expires: '2027-09-09'
+alliance: 5
+jurisdiction:
+- United States
+description: |-
+  IRCNow: The Users' Network
+  IRCNow provides internet services for the free and open source community.
+tos_summary: |-
+  One account per person, no shared accounts; no porn, illegal drugs, gambling, slander, copyright infringement, violent threats, spam, cracking or DDoS; as is without warranty, no liability for data loss or downtime
+  https://ircnow.org/index.php?n=Terms.Terms
+privacy_summary: |-
+  IP address, User-Agent and other account metadata logged and stored permanently; staff have access to e-mails and files, which may be archived permanently; no real name or phone number for most services, Tor often possible; nothing sold to third parties, abuse reports possible; deletion by mail to support@ircnow.org (updated 2023-03-21)
+  https://ircnow.org/index.php?n=Terms.Privacy
+price:
+- free 1 GB (invite only)
+note: 'Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. E-mail of IRCNow, a federation of IRC networks run by their own teams of sysadmins ("The Pony Express", since June 2019). Accounts are by invitation: connect to one of the IRC servers and ask an admin. 1 GB, IMAP, POP3, SMTP and webmail, addresses @ircnow.org. The privacy policy says openly that staff can read e-mails and files and that they may be kept for good. Runs on OpenBSD software (OpenSMTPD) with Dovecot, at FranTech Solutions in the United States. No company is named, so the jurisdiction is the country of the server; the terms also refer to US law. Wayback captures from 2001 belong to an earlier owner of the name; the domain was registered again on 2019-09-09. Mail DNS: SPF -all, DMARC p=none, TLS-RPT; MTA-STS is announced in DNS, but its policy file does not work; no DNSSEC or DANE.'
+links:
+  tos: https://ircnow.org/index.php?n=Terms.Terms
+  privacy: https://ircnow.org/index.php?n=Terms.Privacy
+security:
+  spf: -all
+  dmarc: none
+  mta_sts: broken
+  tls_rpt: 'yes'
+  dnssec: 'no'
+  dane: 'no'
+servers:
+- {kind: IMAP, host: 'imap.ircnow.org:993', note: SSL/TLS}
+- {kind: SMTP, host: 'mail.ircnow.org:465', note: SSL/TLS}
+- {kind: SMTP, host: 'mail.ircnow.org:587', note: STARTTLS}
+- {kind: IMAP software, host: Dovecot}
+online_since: '2019-11-16'
+last_checked: '2026-12-26'

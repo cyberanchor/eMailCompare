@@ -1,0 +1,48 @@
+# eMailCompare provider record; fields are described in data/README.md
+order: 267
+domain: librem.one
+status: auto
+flag: 🇺🇸
+a:
+- {host: '192.241.214.14', flag: 🇺🇸, country: United States, asn: AS14061, org: 'DigitalOcean, LLC'}
+mx:
+- {host: mx.librem.one, flag: 🇺🇸, country: United States, asn: AS212317, org: Hetzner Online GmbH}
+created: '2019-01-05'
+expires: '2028-01-05'
+owner: 🇺🇸 Purism, SPC
+alliance: 5
+jurisdiction:
+- United States
+description: |-
+  Librem One is a growing bundle of ethical services
+  Librem Mail offers you an end-to-end encrypted email account, ensuring that all communication is kept private by using best-in-class cryptography.
+tos_summary: |-
+  User solely responsible for the content and activity of the account; Purism cooperates with lawful requests; users keep their copyright, public messages under CC BY-SA 4.0, DMCA requests to takedown@puri.sm; account names are never reused, a cancelled account deletes all data; a lost password without a recovery address cannot be restored (policy of 2019-04-11, terms and privacy on one page)
+  https://librem.one/policy/
+privacy_summary: |-
+  No ads, no tracking, no profiling, no selling or sharing of data (claimed); messages that are neither public nor end-to-end encrypted count as temporary and are deleted after 30 days; contact only for security problems, changes or a lawful request for account information (policy of 2019-04-11)
+  https://librem.one/policy/
+price:
+- Complete bundle (mail, chat, social, VPN) $7.99/month or $71.91/year
+- Family pack, five complete bundles, $14.99/month or $134.91/year
+note: 'Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. Librem Mail is part of Librem One, the service bundle of the hardware maker Purism, SPC (Social Purpose Corporation, founded 2014, maker of Librem laptops and phones). Mail is only in the paid Complete bundle and the Family pack; the free Basic bundle has chat and social only. Addresses are @librem.one. Works with ordinary IMAP, POP3 and SMTP clients. The policy says that mail which is not end-to-end encrypted is "temporary" and deleted after 30 days: check this before using it as an archive. During the check smtp.librem.one answered port 587 of our server with a temporary error (451), so sending was not confirmed. Mail DNS: SPF -all, DMARC p=reject; no MTA-STS, TLS-RPT, DNSSEC or DANE.'
+links:
+  tos: https://librem.one/policy/
+  privacy: https://librem.one/policy/
+  code: https://source.puri.sm/liberty/services
+  imprint: https://puri.sm/about/
+security:
+  spf: -all
+  dmarc: reject
+  mta_sts: missing
+  tls_rpt: missing
+  dnssec: 'no'
+  dane: 'no'
+servers:
+- {kind: IMAP, host: 'imap.librem.one:993', note: SSL/TLS}
+- {kind: IMAP, host: 'imap.librem.one:143', note: STARTTLS}
+- {kind: SMTP, host: 'smtp.librem.one:587', note: STARTTLS}
+- {kind: POP3, host: 'pop.librem.one:995', note: SSL/TLS}
+- {kind: IMAP software, host: Dovecot}
+online_since: '2019-04-30'
+last_checked: '2026-12-26'

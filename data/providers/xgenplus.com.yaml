@@ -1,0 +1,57 @@
+# eMailCompare provider record; fields are described in data/README.md
+order: 272
+domain: xgenplus.com
+status: auto
+flag: 🇮🇳
+a:
+- {host: '202.157.87.22', flag: 🇮🇳, country: India, asn: AS17753, org: DATA INGENIOUS GLOBAL LIMITED}
+mx:
+- {host: mx1.xgenplus.com, flag: 🇮🇳, country: India, asn: AS17753, org: DATA INGENIOUS GLOBAL LIMITED}
+- {host: mx2.xgenplus.com, flag: 🇮🇳, country: India, asn: AS17753, org: DATA INGENIOUS GLOBAL LIMITED}
+created: '2014-10-11'
+expires: '2027-10-11'
+owner: 🇮🇳 Data Xgen Technologies Pvt Ltd
+jurisdiction:
+- India
+description: |-
+  Indian Email Service for Business | XgenPlus, Made in India
+  Business email from an Indian company, hosted in India: your own domain, addresses in Hindi and 55+ languages, GST invoice, from ₹21 per user a month. Trusted by PSUs, banks and government departments.
+tos_summary: |-
+  Lawful use only, true registration data; fees not refundable unless stated otherwise; liability limited to the amount paid or 100 rupees, whichever is less; terms may change at any time; Indian law, courts of Jaipur
+  https://www.xgenplus.com/terms-conditions
+privacy_summary: |-
+  Name, e-mail, phone number, payment card, device data, IP address, search queries, location and contacts chosen by the user may be collected; the text speaks of advertising and profiles; on the website Google, Meta, LinkedIn and X tags only after consent; Gmail import read-only, not used for ads or AI training; data given out when law or a government request demands it
+  https://www.xgenplus.com/privacy-policy
+price:
+- trial 30 days ₹2/user
+- Starter 2 GB ₹21 per user/month billed yearly
+- Starter Pro 5 GB ₹31
+- Premium 10 GB ₹50
+- Advance 30 GB ₹85
+- Advance Pro 50 GB ₹111
+- Enterprise 100 GB ₹167
+- Enterprise Pro unlimited ₹399
+note: 'Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. Business e-mail on the customer''s own domain, by Data Xgen Technologies Pvt Ltd (Jaipur, Rajasthan; "a Data Group enterprise"); there are no personal addresses on xgenplus.com. Known for internationalised addresses (EAI) in Hindi and other scripts. Plans are per user and can be mixed on one domain; prices without the 18% GST for customers in India; also sold as an on-premises server. Webmail, IMAP, POP3 and SMTP, mobile apps; AI writing help from Starter Pro, S/MIME and data loss prevention from Advance Pro. Servers in India, in the network of Data Ingenious Global Limited (AS17753). Large parts of the privacy policy read like an old Google policy (it mentions YouTube and DoubleClick), so it says little about this service in particular. Mail DNS: SPF ~all, DMARC p=quarantine; no MTA-STS, TLS-RPT, DNSSEC or DANE.'
+links:
+  tos: https://www.xgenplus.com/terms-conditions
+  privacy: https://www.xgenplus.com/privacy-policy
+  imprint: https://www.xgenplus.com/contact.html
+social:
+- https://www.facebook.com/Xgenplusemail
+- https://www.instagram.com/xgenplus
+- https://x.com/xgenplus
+- https://www.linkedin.com/company/xgen-plus
+security:
+  spf: ~all
+  dmarc: quarantine
+  mta_sts: missing
+  tls_rpt: missing
+  dnssec: 'no'
+  dane: 'no'
+servers:
+- {kind: IMAP, host: 'imaps.xgenplus.com:993', note: SSL/TLS}
+- {kind: POP3, host: 'pops.xgenplus.com:995', note: SSL/TLS}
+- {kind: SMTP, host: 'smtps.xgenplus.com:465', note: SSL/TLS}
+- {kind: SMTP, host: 'smtps.xgenplus.com:587', note: STARTTLS}
+online_since: '2014-11-23'
+last_checked: '2026-12-26'

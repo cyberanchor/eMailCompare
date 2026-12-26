@@ -1,0 +1,42 @@
+# eMailCompare provider record; fields are described in data/README.md
+order: 268
+domain: omaera.org
+status: auto
+flag: 🇨🇱
+a:
+- {host: '185.185.40.202', flag: 🇳🇱, country: Netherlands, asn: AS7489, org: HostUS}
+mx:
+- {host: mail.omaera.org, flag: 🇳🇱, country: Netherlands, asn: AS7489, org: HostUS}
+created: '2013-08-31'
+expires: '2027-08-31'
+owner: 🇨🇱 Individual operator
+jurisdiction:
+- Chile
+description: |-
+  オマエラ
+  This is my personal server for some self-hosted services; feel free to use any of them.
+tos_summary: |-
+  Free to use; no illegal activities, malware or spam, accounts removed after justified reports
+  https://omaera.org/server
+privacy_summary: |-
+  IP addresses removed from outgoing mail and from the logs, logs deleted after 5 days; no tracking, no personal information asked for or stored; client connections always encrypted, server-to-server not enforced
+  https://omaera.org/server
+price:
+- free (on request)
+note: 'Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. Personal server of one person, who writes that they live in Chile; other people may use its services. A mailbox is given on request by e-mail with the wanted user name. IMAP, SMTP and Roundcube webmail, spam filter rspamd; addresses @omaera.org. The mail server is in the Netherlands (HostUS) and was moved to OpenBSD with OpenSMTPD in April 2026. The jurisdiction is the country of the operator. Mail DNS: SPF -all, DMARC p=none; no MTA-STS, TLS-RPT, DNSSEC or DANE.'
+links:
+  tos: https://omaera.org/server
+  privacy: https://omaera.org/server
+security:
+  spf: -all
+  dmarc: none
+  mta_sts: missing
+  tls_rpt: missing
+  dnssec: 'no'
+  dane: 'no'
+servers:
+- {kind: IMAP, host: 'mail.omaera.org:993', note: SSL/TLS}
+- {kind: SMTP, host: 'mail.omaera.org:465', note: SSL/TLS}
+- {kind: IMAP software, host: Dovecot}
+online_since: '2014-12-18'
+last_checked: '2026-12-26'

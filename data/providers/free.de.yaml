@@ -1,0 +1,44 @@
+# eMailCompare provider record; fields are described in data/README.md
+order: 264
+domain: free.de
+status: auto
+flag: 🇩🇪
+a:
+- {host: '91.204.6.77', flag: 🇩🇪, country: Germany, asn: AS31371, org: Wissenschaftsladen Dortmund e.V.}
+mx:
+- {host: pop.free.de, flag: 🇩🇪, country: Germany, asn: AS31371, org: Wissenschaftsladen Dortmund e.V.}
+owner: 🇩🇪 Wissenschaftsladen Dortmund e.V.
+alliance: 14
+jurisdiction:
+- Germany
+description: |-
+  Free! – Free!-Projekthomepage
+  Das FREE! Projekt wurde Anfang 1991 vom gemeinnützigen Verein Wissenschaftsladen Dortmund e.V. ins Leben gerufen.
+tos_summary: |-
+  Non-commercial use; no calls for crimes, insulting, racist or pornographic content, false claims, guides to illegal acts, pirated material, spam or attacks on other computers; accounts may be disabled without notice, services refused without reasons, policy changed at any time; no guarantee of availability
+  https://www.free.de/policy/
+privacy_summary: |-
+  No extra data collected, log files only as long as technically needed (connection data deleted after a week at most, according to the about page); nothing given to third parties or sold; data handed to police or prosecutors when the law forces it, users told if allowed
+  https://www.free.de/policy/
+price:
+- by donation (usually 3 to 15 EUR/month for a mailbox)
+note: 'Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. Non-commercial project started in 1991 by the association Wissenschaftsladen Dortmund e.V. (register VR 3129, Dortmund), which also runs its own network (AS31371) and servers. Mailboxes are given on request only: applicants have to explain their interest or identity, for example by a recommendation from a known person or group (FAQ of 2018), and not every request is answered. 200 MB or more, addresses @free.de with aliases, own domains possible; the same address works for XMPP, Nextcloud and the file depot. IMAP, POP3, SMTP and Roundcube webmail. Users are expected to donate towards the costs. Mail DNS: SPF ~all, DMARC p=reject; no MTA-STS, TLS-RPT, DNSSEC or DANE.'
+links:
+  tos: https://www.free.de/policy/
+  privacy: https://www.free.de/policy/
+  imprint: https://www.free.de/impressum/
+security:
+  spf: ~all
+  dmarc: reject
+  mta_sts: missing
+  tls_rpt: missing
+  dnssec: 'no'
+  dane: 'no'
+servers:
+- {kind: IMAP, host: 'pop.free.de:993', note: SSL/TLS}
+- {kind: POP3, host: 'pop.free.de:995', note: SSL/TLS}
+- {kind: SMTP, host: 'smtp.free.de:465', note: SSL/TLS}
+- {kind: SMTP, host: 'smtp.free.de:587', note: STARTTLS}
+- {kind: IMAP software, host: Dovecot}
+online_since: '1996-11-04'
+last_checked: '2026-12-26'

@@ -1,0 +1,45 @@
+# eMailCompare provider record; fields are described in data/README.md
+order: 270
+domain: projectsegfau.lt
+status: auto
+flag: 🇮🇳
+a:
+- {host: '45.145.41.226', flag: 🇩🇪, country: Germany, asn: AS58212, org: dataforest GmbH}
+mx:
+- {host: mail.projectsegfau.lt, flag: 🇮🇳, country: India, asn: AS24560, org: 'Bharti Airtel Ltd., Telemedia Services'}
+created: '2022-04-09'
+expires: '2027-04-10'
+jurisdiction:
+- India
+description: |-
+  Project Segfault
+  Open-source development and hosted services.
+tos_summary: |-
+  No denial of service or disruption, doxxing or harassment, nothing illegal in the USA, the Netherlands or India; services as is, no liability for data loss, users keep their own backups; access ended without warning, serious cases reported to the police
+  https://projectsegfau.lt/legal/tos
+privacy_summary: |-
+  Request logging off by default (IP address and User-Agent not logged), traffic counted, full logs only for a short time during attacks and deleted afterwards; nothing sold or given to outsiders, but data handed to law enforcement with a verified warrant; deletion and GDPR requests by e-mail or Matrix (updated 2024-01-25; written for all services, not for mail in particular)
+  https://projectsegfau.lt/legal/privacy-policy
+price:
+- free (invite only, donations)
+note: 'Auto-collected 2026-12-26 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. Volunteer project hosting open-source services. The mail service (Mailu, with Roundcube webmail) carries the project''s own mail and is open by invitation to people who contact the team; 2 GB per user, more on request. The mail server stands on a residential line in India (Bharti Airtel), so outgoing mail goes through a relay provided by Selea; the website is in Germany. No company is named, so the jurisdiction is the country of the mail server. The .lt domain is a play on the word "segfault", not a sign of Lithuania. Takes donations by Liberapay, UPI and cryptocurrency (Monero, Bitcoin, Litecoin). Mail DNS: SPF ~all, DMARC p=reject, DNSSEC; no MTA-STS, TLS-RPT or DANE.'
+links:
+  tos: https://projectsegfau.lt/legal/tos
+  privacy: https://projectsegfau.lt/legal/privacy-policy
+  code: https://github.com/ProjectSegfault/
+  imprint: https://projectsegfau.lt/team
+security:
+  spf: ~all
+  dmarc: reject
+  mta_sts: missing
+  tls_rpt: missing
+  dnssec: 'yes'
+  dane: 'no'
+servers:
+- {kind: IMAP, host: 'mail.projectsegfau.lt:993', note: SSL/TLS}
+- {kind: IMAP, host: 'mail.projectsegfau.lt:143', note: STARTTLS}
+- {kind: SMTP, host: 'mail.projectsegfau.lt:465', note: SSL/TLS}
+- {kind: SMTP, host: 'mail.projectsegfau.lt:587', note: STARTTLS}
+- {kind: POP3, host: 'mail.projectsegfau.lt:995', note: SSL/TLS}
+online_since: '2022-04-25'
+last_checked: '2026-12-26'
