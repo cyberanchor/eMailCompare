@@ -2,7 +2,9 @@
 # (https://codeberg.org/cyberanchor/<same name>).
 # Safe by design: no --force and no --prune, so nothing on Codeberg is ever deleted or
 # overwritten; if history here is rewritten, the push is refused and this run fails.
-# If Codeberg answers 504 (gateway timeout), the push is repeated once after 5 minutes.
+# The token goes with the very first request (http.proactiveAuth): during overload Codeberg
+# answers 504 to requests without it, and git by default sends the first one without it.
+# If Codeberg answers 502, 503 or 504, the push is repeated once after 5 minutes.
 name: copy to Codeberg
 on:
   push:
@@ -31,12 +33,12 @@ jobs:
           git clone --bare --quiet "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo.git
           cd repo.git
           push() {
-            git push "https://cyberanchor:${CODEBERG_TOKEN}@codeberg.org/cyberanchor/${REPO}.git" \
+            git -c http.proactiveAuth=basic push "https://cyberanchor:${CODEBERG_TOKEN}@codeberg.org/cyberanchor/${REPO}.git" \
               'refs/heads/*:refs/heads/*' 'refs/tags/*:refs/tags/*' 2>&1 | tee ../push.log
           }
           if ! push; then
-            grep -q 'returned error: 504' ../push.log || exit 1
-            echo "::warning::Codeberg answered 504, one more push in 5 minutes"
+            grep -q 'returned error: 50[234]' ../push.log || exit 1
+            echo "::warning::Codeberg answered 502, 503 or 504, one more push in 5 minutes"
             sleep 300
             push
           fi
