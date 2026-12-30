@@ -18478,19 +18478,62 @@
     "tos_summary": "Lawful use only; no spam, phishing, mail-bombing, abuse of aliases, scanning or attacks, no unsolicited mail to officials or police; no CSAM (reported to NCMEC and the NCA), non-consensual intimate images, gore, doxxing, malware or harassment; accounts and invite codes may not be sold, aliases may be traded; uploads and mailboxes not inspected proactively (claimed), action on reports and abuse signals; content removal, restriction, suspension or ban; material changes announced in the dashboard (updated 2026-04-22)\nhttps://alo.ne/legal/terms"
   },
   {
-    "description": "Hosted email for a domain you already own. Mailboxes support webmail and standard IMAP and SMTP clients.",
+    "a": [
+      {
+        "asn": "AS13335",
+        "country": "United States",
+        "flag": "🇺🇸",
+        "host": "172.67.181.4",
+        "org": "Cloudflare, Inc."
+      },
+      {
+        "asn": "AS13335",
+        "country": "United States",
+        "flag": "🇺🇸",
+        "host": "104.21.83.194",
+        "org": "Cloudflare, Inc."
+      }
+    ],
+    "alliance": 5,
+    "created": "2026-10-31",
+    "description": "Free Custom Domain Email (Freemail)\nPrivate email at your own domain, with encrypted message storage, passkeys, and the mail app you already use.",
     "domain": "freecustomdomain.email",
+    "expires": "2027-10-31",
     "flag": "🇺🇸",
+    "jurisdiction": [
+      "United States"
+    ],
+    "last_checked": "2026-12-30",
     "links": {
       "privacy": "https://freecustomdomain.email/privacy/",
       "tos": "https://freecustomdomain.email/terms/"
     },
-    "note": "The operator reports up to 10 mailboxes on one existing domain with 500 MB of shared storage. Signup is subject to beta capacity. This record was submitted by the operator and awaits independent registration and testing.",
+    "mx": [
+      {
+        "asn": "AS16276",
+        "country": "United States",
+        "flag": "🇺🇸",
+        "host": "mail.freecustomdomain.email",
+        "org": "OVH SAS"
+      }
+    ],
+    "note": "Auto-collected 2026-12-30 (DNS, RDAP/whois, website, mail DNS checks); registration not tested. First submitted by the operator (pull request #9). Mail for a domain you already own: the service gives no addresses on a domain of its own and sells no domains. Public beta, sign-up depends on free capacity and was open on 2026-12-30. The sign-up form asks for a recovery email outside the service, which has to be confirmed by a link, and a password of at least 12 characters; no phone or name field (read from the site's code). Webmail, or mail clients over IMAP and SMTP with app passwords (per the operator). Passkeys and two-factor sign-in. New organizations can send one message every five seconds. Not end-to-end encrypted: the service holds the keys. United States = country of the operator per the terms; they name Auralion Labs without a legal form or a postal address. Mail servers at OVH in the United States, Apache James; the website is behind Cloudflare, the mail servers are not. IMAP 993, SMTP 465 and 587 answer with a valid certificate. The domain was registered on 2026-10-31. Mail DNS: SPF -all, DMARC p=none; no MTA-STS, TLS-RPT, DNSSEC or DANE.",
+    "online_since": "2026-11-01",
     "order": 274,
     "owner": "🇺🇸 Auralion Labs",
     "price": [
-      "Free public beta"
+      "free (public beta): 1 own domain, 10 mailboxes, 500 MB shared",
+      "Premium 1 GB announced, no price yet"
     ],
+    "privacy_summary": "Message bodies and attachments encrypted at rest, but not end-to-end: the service holds the keys and operators with server access can read mail; addresses, headers, folders and delivery records partly readable in the database; no sale of mail, no ads based on it, no AI training on it (claimed); an external AI service reviews organizations for higher sending limits (organization name, domains, sending counts; no message content or recipients); deleted mail can stay in queues, storage versions and recovery copies, no periods named; remote images blocked in webmail\nhttps://freecustomdomain.email/privacy/",
+    "security": {
+      "dane": "no",
+      "dmarc": "none",
+      "dnssec": "no",
+      "mta_sts": "missing",
+      "spf": "-all",
+      "tls_rpt": "missing"
+    },
     "servers": [
       {
         "host": "mail.freecustomdomain.email:993",
@@ -18506,8 +18549,13 @@
         "host": "mail.freecustomdomain.email:587",
         "kind": "SMTP",
         "note": "STARTTLS"
+      },
+      {
+        "host": "Apache James",
+        "kind": "IMAP software"
       }
     ],
-    "status": "pending"
+    "status": "auto",
+    "tos_summary": "18+; lawful use only; no spam, scraped, bought or guessed address lists, phishing, malware, harassment or CSAM; no several accounts to get around limits; only domains you own or may use, control can be re-checked; sending speed and other limits apply; mail content not sold, not used for ads or AI training (claimed); paid plans renew automatically, 30 days' notice of price changes; restriction or suspension for violations, with reasons and a review where practical; provided as is, liability up to $100 or 12 months of fees; no forced arbitration (updated 2026-11-15)\nhttps://freecustomdomain.email/terms/"
   }
 ]
