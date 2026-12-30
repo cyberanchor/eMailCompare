@@ -1,0 +1,17 @@
+# eMailCompare provider record; fields are described in data/README.md
+order: 274
+domain: freecustomdomain.email
+status: pending
+flag: 🇺🇸
+owner: 🇺🇸 Auralion Labs
+description: Hosted email for a domain you already own. Mailboxes support webmail and standard IMAP and SMTP clients.
+price:
+- Free public beta
+note: The operator reports up to 10 mailboxes on one existing domain with 500 MB of shared storage. Signup is subject to beta capacity. This record was submitted by the operator and awaits independent registration and testing.
+links:
+  tos: https://freecustomdomain.email/terms/
+  privacy: https://freecustomdomain.email/privacy/
+servers:
+- {kind: IMAP, host: 'mail.freecustomdomain.email:993', note: SSL/TLS}
+- {kind: SMTP, host: 'mail.freecustomdomain.email:465', note: SSL/TLS}
+- {kind: SMTP, host: 'mail.freecustomdomain.email:587', note: STARTTLS}

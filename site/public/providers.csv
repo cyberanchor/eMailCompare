@@ -1802,3 +1802,6 @@ IMAP | mail.alo.ne:143 | STARTTLS
 SMTP | mail.alo.ne:465 | SSL/TLS
 SMTP | mail.alo.ne:587 | STARTTLS
 IMAP software | Dovecot","2024-04-06","2026-12-26"
+"🇺🇸","freecustomdomain.email","","","","","","🇺🇸 Auralion Labs","","","Hosted email for a domain you already own. Mailboxes support webmail and standard IMAP and SMTP clients.","","","","","Free public beta","","The operator reports up to 10 mailboxes on one existing domain with 500 MB of shared storage. Signup is subject to beta capacity. This record was submitted by the operator and awaits independent registration and testing.","https://freecustomdomain.email/terms/","https://freecustomdomain.email/privacy/","","","","","","IMAP | mail.freecustomdomain.email:993 | SSL/TLS
+SMTP | mail.freecustomdomain.email:465 | SSL/TLS
+SMTP | mail.freecustomdomain.email:587 | STARTTLS","",""

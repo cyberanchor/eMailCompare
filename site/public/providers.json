@@ -18476,5 +18476,38 @@
     ],
     "status": "auto",
     "tos_summary": "Lawful use only; no spam, phishing, mail-bombing, abuse of aliases, scanning or attacks, no unsolicited mail to officials or police; no CSAM (reported to NCMEC and the NCA), non-consensual intimate images, gore, doxxing, malware or harassment; accounts and invite codes may not be sold, aliases may be traded; uploads and mailboxes not inspected proactively (claimed), action on reports and abuse signals; content removal, restriction, suspension or ban; material changes announced in the dashboard (updated 2026-04-22)\nhttps://alo.ne/legal/terms"
+  },
+  {
+    "description": "Hosted email for a domain you already own. Mailboxes support webmail and standard IMAP and SMTP clients.",
+    "domain": "freecustomdomain.email",
+    "flag": "🇺🇸",
+    "links": {
+      "privacy": "https://freecustomdomain.email/privacy/",
+      "tos": "https://freecustomdomain.email/terms/"
+    },
+    "note": "The operator reports up to 10 mailboxes on one existing domain with 500 MB of shared storage. Signup is subject to beta capacity. This record was submitted by the operator and awaits independent registration and testing.",
+    "order": 274,
+    "owner": "🇺🇸 Auralion Labs",
+    "price": [
+      "Free public beta"
+    ],
+    "servers": [
+      {
+        "host": "mail.freecustomdomain.email:993",
+        "kind": "IMAP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "mail.freecustomdomain.email:465",
+        "kind": "SMTP",
+        "note": "SSL/TLS"
+      },
+      {
+        "host": "mail.freecustomdomain.email:587",
+        "kind": "SMTP",
+        "note": "STARTTLS"
+      }
+    ],
+    "status": "pending"
   }
 ]

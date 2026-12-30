@@ -336,6 +336,7 @@ Email services awaiting manual account registration and subsequent testing.
 | ❌      | yandex.ru               | 🇷🇺   |
 | ❌      | riseup.net              | 🇺🇸   |
 | ❌      | lain.rocks              | 🇫🇷   |
+| ❌      | freecustomdomain.email  | 🇺🇸   |
 
 
 ## Contributors
