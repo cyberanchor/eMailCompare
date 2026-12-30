@@ -342,7 +342,7 @@ Email services awaiting manual account registration and subsequent testing.
 ## Contributors
 
 <a href="https://github.com/cyberanchor/eMailCompare/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=cyberanchor/eMailCompare" />
+  <img src="https://contrib.rocks/image?repo=cyberanchor/eMailCompare&max=100" />
 </a>
 <a href="https://github.com/titanism" title="titanism">
   <img src="https://github.com/titanism.png?size=64" width="64" height="64" alt="titanism" />
